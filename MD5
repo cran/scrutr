@@ -1,13 +1,13 @@
-50b9ba2c63462f83e9b46ebc9c8cabd1 *DESCRIPTION
+432f998324ff7d65987ca3c784bf9a61 *DESCRIPTION
 ed21810c9e3487a80970f854a10d53b6 *LICENSE
 ca9b3c7f1b1f9698b9965903999dad70 *NAMESPACE
-65556440cfec6a0a2d32765315f68f1b *NEWS.md
+a1ae0413c2ce8a5c145a947c37a57a40 *NEWS.md
 864f98d3a95d21182f2854fb67b7742f *R/chars_structure.R
 420160fba8400b9b203c1b9a2eddc71f *R/chars_structure_general.R
 6a5c6fabadce29fb952ff28839de3e44 *R/convert_all.R
 7383c0b8ea6057076754d59f2ed39e7a *R/convert_r.R
 8986740572ec721e14702ded76fea83c *R/detect_chars_structure.R
-c98af4c0ac544e43c42fb0453eb686b4 *R/detect_chars_structure_datasets.R
+70b33e02b10661e441fb483552c8ed2d *R/detect_chars_structure_datasets.R
 62e31d6c38eab026778a9fd599f64b9e *R/dupl_show.R
 89d2a772b1e10db12b2ab9e663eaa378 *R/dupl_sources.R
 27182f612e14d1c0d28fa6c03826e033 *R/folder_structure_replicate.R
@@ -29,7 +29,7 @@ df6cc46bc7fae1a55b713f3d5065b35a *R/scrutr-package.R
 bd0bc6d4baa1686f3bbabe2eff7b5129 *R/vars_detect.R
 60e0d566fc0982b2c59e8043618357d3 *R/vars_detect_everywhere.R
 0ee760ae18f6406d2820fa7b3a615af6 *R/vars_detect_not_everywhere.R
-a8d2008022e5b66f4983f75025b85bb6 *README.md
+9e4ea040b131d343574e31fbbaddc8f3 *README.md
 3d456b7312040caf11c759272f62d515 *build/vignette.rds
 56405fa7678acc3a2e86d7615d45e328 *inst/WORDLIST
 81745cf9abc0f9ed7cd72c251571c62e *inst/detect_chars_structure_datasets/AK.xlsx
@@ -110,7 +110,7 @@ caa4ec407c0680d50925f45a8000a08b *man/chars_structure.Rd
 24dd031381ab87efbdb583304c852a02 *man/convert_all.Rd
 11a32fdfe558daca9534f5932800639e *man/convert_r.Rd
 31bd972ae89c9631f454477260c9edbd *man/detect_chars_structure.Rd
-58100e842bdbadce68ff1863f4725816 *man/detect_chars_structure_datasets.Rd
+badab9d807b6aec4b28b124f534c9485 *man/detect_chars_structure_datasets.Rd
 74a9bd130787cc3aed2a68db99203bc9 *man/dupl_show.Rd
 5852020bf48c0cdfb8a31fd4388eb6d9 *man/dupl_sources.Rd
 2f8d3674ad10888cda5c9e36877aada0 *man/folder_structure_replicate.Rd
@@ -138,7 +138,7 @@ be7448b3ea76ff47613a5ff7ac040435 *tests/testthat.R
 0ed3671126c1878fe58e9362ae2fb78b *tests/testthat/test-convert_all.R
 18259f77047d9b94719d77ad0d8c22e4 *tests/testthat/test-convert_r.R
 d47118ec1b053b1de04bba835cd7a914 *tests/testthat/test-detect_chars_structure.R
-be0ac6c12e19673e9e189c3cf3de3765 *tests/testthat/test-detect_chars_structure_datasets.R
+c48c25c7551b77bf612b28f5df3ffb1c *tests/testthat/test-detect_chars_structure_datasets.R
 bf05460ad8c84098ba5a59b82f6fe0db *tests/testthat/test-dupl_show.R
 0ba454ec0e508985250d9c198496eab9 *tests/testthat/test-dupl_sources.R
 235409dd1d8ac0ca601b2db767b40e49 *tests/testthat/test-folder_structure_replicate.R
